@@ -4,13 +4,15 @@
   "private": true,
   "scripts": {
     "deploy": "wrangler publish --env production",
-    "start": "wrangler dev"
+    "start": "node init && wrangler dev"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20230419.0",
+    "dotenv": "^8.2.0",
     "itty-router": "^4.0.9",
+    "node-fetch": "^3.3.2",
+    "prettier": "^2.8.8",
     "typescript": "^5.0.4",
-    "wrangler": "^3.0.0",
-		"prettier": "^2.8.8"
+    "wrangler": "^3.0.0"
   }
 }
